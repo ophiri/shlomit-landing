@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>שלומית | מאורגנת בכירה למעברי דירה וסידור הבית</title>
+  <meta name="description" content="שירות פרימיום לסידור מקצועי של המטבח והבית במעבר דירה. נכנסים לבית החדש כשהמטבח כבר מסודר ומתפקד.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand-primary: #1a7a7a;
+      --brand-primary-dark: #145f5f;
+      --brand-primary-light: #e0f2f2;
+      --brand-secondary: #f5a623;
+      --brand-bg: #f8fafa;
+      --brand-surface: #ffffff;
+      --brand-text: #2c3e50;
+      --brand-text-muted: #5a6d7e;
+      --brand-text-light: #8899a6;
+      --brand-border: #e1e8ed;
+      --brand-success: #27ae60;
+      --brand-whatsapp: #25D366;
+      --brand-whatsapp-dark: #1da851;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+      --shadow-md: 0 4px 14px rgba(0,0,0,0.1);
+      --shadow-lg: 0 10px 30px rgba(0,0,0,0.12);
+      --radius: 12px;
+      --radius-lg: 20px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Heebo', 'Segoe UI', Tahoma, sans-serif;
+      background: var(--brand-bg);
+      color: var(--brand-text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ─── Hero Section ─── */
+    .hero {
+      background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-primary-dark) 100%);
+      color: #fff;
+      padding: 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 60%);
+      animation: shimmer 15s ease-in-out infinite;
+    }
+
+    @keyframes shimmer {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(5%, 5%); }
+    }
+
+    .hero-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 24px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero-logo svg {
+      width: 48px;
+      height: 48px;
+    }
+
+    .hero-logo-text {
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-tagline {
+      font-size: 1.8rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+
+    .hero-subtitle {
+      font-size: 1.15rem;
+      font-weight: 300;
+      text-align: center;
+      opacity: 0.9;
+      max-width: 600px;
+      margin-bottom: 32px;
+    }
+
+    .hero-image-wrapper {
+      width: 100%;
+      max-width: 520px;
+      border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+      overflow: hidden;
+      box-shadow: 0 -4px 30px rgba(0,0,0,0.2);
+    }
+
+    .hero-image-wrapper img {
+      width: 100%;
+      display: block;
+    }
+
+    /* ─── Trust Bar ─── */
+    .trust-bar {
+      background: var(--brand-surface);
+      border-bottom: 1px solid var(--brand-border);
+      padding: 20px 24px;
+    }
+
+    .trust-bar-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.95rem;
+      color: var(--brand-text-muted);
+      font-weight: 500;
+    }
+
+    .trust-item .icon {
+      font-size: 1.3rem;
+    }
+
+    /* ─── Section Common ─── */
+    .section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 24px;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--brand-primary-dark);
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--brand-text-muted);
+      text-align: center;
+      margin-bottom: 40px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ─── Intro ─── */
+    .intro-text {
+      font-size: 1.15rem;
+      line-height: 1.9;
+      color: var(--brand-text);
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .intro-highlight {
+      background: var(--brand-primary-light);
+      color: var(--brand-primary-dark);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    /* ─── Services ─── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--brand-surface);
+      border: 1px solid var(--brand-border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      position: relative;
+    }
+
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-card .step-number {
+      position: absolute;
+      top: -14px;
+      right: 20px;
+      background: var(--brand-primary);
+      color: #fff;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .service-card .card-icon {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--brand-text);
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+      color: var(--brand-text-muted);
+      line-height: 1.6;
+    }
+
+    /* ─── Highlight Box ─── */
+    .highlight-box {
+      background: linear-gradient(135deg, var(--brand-primary-light) 0%, #f0fafa 100%);
+      border: 2px solid var(--brand-primary);
+      border-radius: var(--radius-lg);
+      padding: 40px 32px;
+      text-align: center;
+      margin: 0 auto;
+      max-width: 700px;
+    }
+
+    .highlight-box .quote-icon {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+
+    .highlight-box p {
+      font-size: 1.15rem;
+      color: var(--brand-primary-dark);
+      font-weight: 500;
+      line-height: 1.8;
+    }
+
+    /* ─── CTA Section ─── */
+    .cta-section {
+      background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-primary-dark) 100%);
+      padding: 60px 24px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .cta-section h2 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .cta-section p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      margin-bottom: 32px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+      color: #fff;
+      padding: 18px 48px;
+      border-radius: 50px;
+      font-size: 1.3rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 6px 28px rgba(37, 211, 102, 0.5);
+      font-family: 'Heebo', sans-serif;
+      animation: cta-glow 2s ease-in-out infinite;
+      letter-spacing: 0.3px;
+    }
+
+    .btn-whatsapp:hover {
+      background: linear-gradient(135deg, #1da851 0%, #0d7a6c 100%);
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 8px 35px rgba(37, 211, 102, 0.6);
+    }
+
+    .btn-whatsapp svg {
+      width: 30px;
+      height: 30px;
+      fill: #fff;
+    }
+
+    @keyframes cta-glow {
+      0%, 100% { box-shadow: 0 6px 28px rgba(37, 211, 102, 0.5); }
+      50% { box-shadow: 0 6px 40px rgba(37, 211, 102, 0.75); }
+    }
+
+    /* Hero CTA - extra prominent */
+    .hero-cta {
+      font-size: 1.4rem;
+      padding: 20px 52px;
+      margin-bottom: 28px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-cta::after {
+      content: '👇 לחצו כאן';
+      position: absolute;
+      bottom: -28px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.7);
+      font-weight: 400;
+      white-space: nowrap;
+      animation: bounce-hint 1.5s ease-in-out infinite;
+    }
+
+    @keyframes bounce-hint {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(4px); }
+    }
+
+    .btn-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: transparent;
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 2px solid rgba(255,255,255,0.4);
+      transition: background 0.2s, border-color 0.2s;
+      font-family: 'Heebo', sans-serif;
+      direction: ltr;
+    }
+
+    .btn-phone:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(255,255,255,0.7);
+    }
+
+    /* ─── Floating WhatsApp ─── */
+    .floating-wa {
+      position: fixed;
+      bottom: 90px;
+      left: 24px;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+      border-radius: 50px;
+      padding: 14px 22px 14px 16px;
+      box-shadow: 0 6px 24px rgba(37, 211, 102, 0.55);
+      transition: transform 0.2s, box-shadow 0.2s;
+      animation: pulse-wa 2s ease-in-out infinite;
+      text-decoration: none;
+      color: #fff;
+      font-family: 'Heebo', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .floating-wa:hover {
+      transform: scale(1.08);
+      box-shadow: 0 8px 32px rgba(37, 211, 102, 0.7);
+    }
+
+    .floating-wa svg {
+      width: 32px;
+      height: 32px;
+      fill: #fff;
+      flex-shrink: 0;
+    }
+
+    @keyframes pulse-wa {
+      0%, 100% { box-shadow: 0 6px 24px rgba(37, 211, 102, 0.55); }
+      50% { box-shadow: 0 6px 36px rgba(37, 211, 102, 0.8); }
+    }
+
+    /* ─── Sticky Bottom CTA Bar (mobile) ─── */
+    .sticky-bottom-cta {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      .sticky-bottom-cta {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 999;
+        background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+        padding: 14px 20px;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+        text-decoration: none;
+        color: #fff;
+        font-family: 'Heebo', sans-serif;
+        font-size: 1.15rem;
+        font-weight: 800;
+      }
+
+      .sticky-bottom-cta svg {
+        width: 26px;
+        height: 26px;
+        fill: #fff;
+      }
+
+      .floating-wa {
+        display: none;
+      }
+
+      footer {
+        padding-bottom: 70px;
+      }
+    }
+
+    /* ─── Footer ─── */
+    footer {
+      background: var(--brand-surface);
+      border-top: 1px solid var(--brand-border);
+      padding: 24px;
+      text-align: center;
+      color: var(--brand-text-light);
+      font-size: 0.85rem;
+    }
+
+    /* ─── Responsive ─── */
+    @media (max-width: 768px) {
+      .hero-tagline {
+        font-size: 1.4rem;
+      }
+      .hero-subtitle {
+        font-size: 1rem;
+      }
+      .hero-logo-text {
+        font-size: 1.8rem;
+      }
+      .hero-inner {
+        padding: 32px 16px 0;
+      }
+      .section {
+        padding: 40px 16px;
+      }
+      .trust-bar-inner {
+        gap: 20px;
+      }
+      .trust-item {
+        font-size: 0.85rem;
+      }
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+      .highlight-box {
+        padding: 28px 20px;
+      }
+      .cta-section h2 {
+        font-size: 1.4rem;
+      }
+      .btn-whatsapp {
+        padding: 14px 32px;
+        font-size: 1.05rem;
+      }
+    }
+
+    /* ─── Animations ─── */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ════════ HERO ════════ -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-logo">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 4L4 20h6v20h28V20h6L24 4z" fill="rgba(255,255,255,0.2)" stroke="#fff" stroke-width="2"/>
+          <rect x="18" y="16" width="12" height="10" rx="2" fill="none" stroke="#fff" stroke-width="2"/>
+          <path d="M22 30v8h4v-8" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="hero-logo-text">שלומית</span>
+      </div>
+      <h1 class="hero-tagline">עוברים דירה בראש שקט?<br>אני אארגן את זה! 🏠</h1>
+      <p class="hero-subtitle">שירות פרימיום שמאפשר להיכנס לבית החדש כשהמטבח כבר מסודר ומתפקד – בלי הכאוס שמגיע אחרי המעבר.</p>
+      <!-- Hero CTA -->
+      <a href="https://wa.me/972544300639?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%AA%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%2F%D7%AA%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%20%D7%A1%D7%99%D7%93%D7%95%D7%A8%20%D7%94%D7%9E%D7%98%D7%91%D7%97%20%D7%91%D7%9E%D7%A2%D7%91%D7%A8%20%D7%93%D7%99%D7%A8%D7%94%20%F0%9F%8F%A0"
+         class="btn-whatsapp hero-cta" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        דברו איתי בוואטסאפ – אני זמינה!
+      </a>
+      <div class="hero-image-wrapper">
+        <img src="fc2da72e-f94e-4b50-bda1-b713167fda53.jpg" alt="שלומית – מאורגנת בכירה למעברי דירה וסידור הבית" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ TRUST BAR ════════ -->
+  <div class="trust-bar">
+    <div class="trust-bar-inner">
+      <div class="trust-item"><span class="icon">⭐</span> ניסיון של שנים</div>
+      <div class="trust-item"><span class="icon">🏆</span> שירות אישי ללא פשרות</div>
+      <div class="trust-item"><span class="icon">🤝</span> מלוות מ-א׳ ועד ת׳</div>
+      <div class="trust-item"><span class="icon">✨</span> שקט נפשי מהרגע הראשון</div>
+    </div>
+  </div>
+
+  <!-- ════════ INTRO ════════ -->
+  <section class="section fade-in">
+    <p class="intro-text">
+      עוברים דירה בקרוב? או מכירים מישהו שעובר?
+      <br><br>
+      אני מציעה <span class="intro-highlight">שירות פרימיום</span> שמאפשר להיכנס לבית החדש כשהמטבח כבר מסודר ומתפקד – בלי הכאוס שמגיע אחרי המעבר.
+      <br><br>
+      בזמן שאתם מטפלים בכל שאר המעבר, אני דואגת ש<strong>הלב של הבית</strong> יהיה מוכן, מסודר ונעים מהרגע הראשון.
+    </p>
+  </section>
+
+  <!-- ════════ SERVICES ════════ -->
+  <section class="section fade-in" style="padding-top: 0;">
+    <h2 class="section-title">מה כולל השירות?</h2>
+    <p class="section-subtitle">תהליך מקצועי ומסודר, מתחילת התכנון ועד הכניסה לבית</p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="step-number">1</div>
+        <div class="card-icon">📋</div>
+        <h3>ביקור מקדים לתכנון</h3>
+        <p>ביקור מקדים לתכנון המטבח בבית החדש – מודדים, מתכננים ומכינים הכל מראש.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="step-number">2</div>
+        <div class="card-icon">🚛</div>
+        <h3>קבלת הציוד עם ההובלה</h3>
+        <p>הגעה לדירה עם ההובלה וקבלת הציוד – אני כבר שם כשהקרטונים מגיעים.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="step-number">3</div>
+        <div class="card-icon">🧹</div>
+        <h3>תיאום ופיקוח על הניקיון</h3>
+        <p>תיאום ופיקוח על הניקיון לפי הצורך – כדי שהכל יהיה נקי ומוכן.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="step-number">4</div>
+        <div class="card-icon">🍳</div>
+        <h3>סידור מקצועי של המטבח</h3>
+        <p>עד 6 שעות של סידור מקצועי ויסודי – כלים, סירים, מזווה ותבלינים, הכל במקום.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="step-number">5</div>
+        <div class="card-icon">🛋️</div>
+        <h3>ממשיכים הלאה</h3>
+        <p>אם נשאר זמן – ממשיכים גם לסידור פינת האוכל או הסלון.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ HIGHLIGHT ════════ -->
+  <section class="section fade-in" style="padding-top: 0;">
+    <div class="highlight-box">
+      <div class="quote-icon">💛</div>
+      <p>
+        בזמן שאתם מטפלים בכל שאר המעבר,<br>
+        אני דואגת שהלב של הבית יהיה מוכן,<br>
+        <strong>מסודר ונעים מהרגע הראשון.</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- ════════ CTA ════════ -->
+  <section class="cta-section">
+    <h2>מעוניינים לשמוע פרטים?</h2>
+    <p>השאירו הודעה בוואטסאפ ואחזור אליכם בהקדם</p>
+    <div class="cta-buttons">
+      <a href="https://wa.me/972544300639?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%AA%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%2F%D7%AA%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%20%D7%A1%D7%99%D7%93%D7%95%D7%A8%20%D7%94%D7%9E%D7%98%D7%91%D7%97%20%D7%91%D7%9E%D7%A2%D7%91%D7%A8%20%D7%93%D7%99%D7%A8%D7%94%20%F0%9F%8F%A0" 
+         class="btn-whatsapp" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        שלחו הודעה בוואטסאפ
+      </a>
+      <a href="tel:054-430-0639" class="btn-phone">
+        📞 054-430-0639
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════ FOOTER ════════ -->
+  <footer>
+    <p>© 2026 שלומית – מאורגנת בכירה למעברי דירה וסידור הבית | כל הזכויות שמורות</p>
+  </footer>
+
+  <!-- ════════ FLOATING WHATSAPP (desktop) ════════ -->
+  <a href="https://wa.me/972544300639?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%AA%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%2F%D7%AA%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%20%D7%A1%D7%99%D7%93%D7%95%D7%A8%20%D7%94%D7%9E%D7%98%D7%91%D7%97%20%D7%91%D7%9E%D7%A2%D7%91%D7%A8%20%D7%93%D7%99%D7%A8%D7%94%20%F0%9F%8F%A0"
+     class="floating-wa" target="_blank" rel="noopener" aria-label="שלחו הודעה בוואטסאפ">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    שלחו הודעה
+  </a>
+
+  <!-- ════════ STICKY BOTTOM CTA (mobile) ════════ -->
+  <a href="https://wa.me/972544300639?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%AA%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%2F%D7%AA%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%20%D7%A1%D7%99%D7%93%D7%95%D7%A8%20%D7%94%D7%9E%D7%98%D7%91%D7%97%20%D7%91%D7%9E%D7%A2%D7%91%D7%A8%20%D7%93%D7%99%D7%A8%D7%94%20%F0%9F%8F%A0"
+     class="sticky-bottom-cta" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    💬 דברו איתי בוואטסאפ עכשיו
+  </a>
+
+  <!-- ════════ SCROLL ANIMATIONS ════════ -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
